@@ -1,0 +1,8 @@
+:root { --primary:#111; --bg:#fff; --spacing:1rem; }
+*{box-sizing:border-box}
+body{font:16px/1.6 system-ui;background:var(--bg);color:#222;margin:0}
+.container{max-width:900px;margin:0 auto;padding:var(--spacing)}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.menu{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+img{max-width:100%;height:auto}
+@media (max-width:600px){ .menu{flex-wrap:wrap} }
